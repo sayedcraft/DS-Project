@@ -1,0 +1,3 @@
+Method,Execution_Time_ms,Speedup_Factor
+Full Heap Sort (O(N log N)),7.86715,1.0
+Build Heap + Extract K (O(N + K log N)),0.65485,12.0137

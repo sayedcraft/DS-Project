@@ -1,0 +1,5 @@
+Dataset_State,Algorithm,Avg_Time_us
+Completely Random,Insertion Sort,0.53014
+Completely Random,Selection Sort,1.00044
+Nearly Sorted,Insertion Sort,0.10174
+Nearly Sorted,Selection Sort,0.49
